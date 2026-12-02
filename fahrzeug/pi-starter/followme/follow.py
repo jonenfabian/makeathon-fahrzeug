@@ -95,7 +95,7 @@ def main(argv: list[str] | None = None) -> int:
     preliminary = argparse.ArgumentParser(add_help=False)
     preliminary.add_argument("--konfiguration", type=Path)
     selected, _ = preliminary.parse_known_args(argv)
-    ap = argparse.ArgumentParser(description="Follow-me: einer Person folgen", parents=[preliminary])
+    ap = argparse.ArgumentParser(description="Fahrzeug: einer Person folgen", parents=[preliminary])
     ap.add_argument("--erkenner", choices=["aruco", "farbe", "person", "coral"], default="aruco")
     ap.add_argument("--quelle", default="picam", help="picam | Webcam-Nummer | Videodatei")
     ap.add_argument("--port", default="/dev/ttyACM0", help="serielle Schnittstelle des Pico")

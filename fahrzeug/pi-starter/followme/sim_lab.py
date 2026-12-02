@@ -407,7 +407,7 @@ def make_server(lab: Lab, port: int = 8000):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Follow-Me-Lernlabor mit virtueller Kamera und Pico-Firmware")
+    parser = argparse.ArgumentParser(description="Fahrzeug-Lernlabor mit virtueller Kamera und Pico-Firmware")
     parser.add_argument("--port", type=int, default=8000)
     parser.add_argument("--szenario", choices=SCENARIOS, default="folgen")
     parser.add_argument("--aufgabe", type=Path, help="Eigene Python-Datei mit create_task()")

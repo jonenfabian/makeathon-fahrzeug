@@ -65,7 +65,7 @@ def run(stdscr: curses.window, link: McuLink,
 
         st = link.status
         stdscr.erase()
-        stdscr.addstr(0, 0, "Follow-me Fernsteuerung  (R scharf, Pfeile fahren, Leertaste Stopp, Q Ende)")
+        stdscr.addstr(0, 0, "Fahrzeug Fernsteuerung  (R scharf, Pfeile fahren, Leertaste Stopp, Q Ende)")
         if st:
             stdscr.addstr(2, 0, f"Zustand: {st.state:8s}  Flags: {' '.join(st.flag_names()) or '-'}")
             stdscr.addstr(3, 0, f"Soll:    v={v:+.2f} m/s  w={w:+.2f} rad/s")
