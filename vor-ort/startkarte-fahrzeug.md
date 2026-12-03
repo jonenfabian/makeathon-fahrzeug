@@ -66,7 +66,7 @@ Hostschlüssel mit den Geräteangaben ab. Gebt das Passwort in der Passwortabfra
 
 > **Vor der ersten Fahrt** (einmal je Fahrzeug)
 >
-> Habt ihr die Seiten 08–09 der Oberdeck-Bildanleitung schon erledigt, ist dieser Kasten erfüllt.
+> Habt ihr die Schritte 08–09 der Oberdeck-Bildanleitung schon erledigt, ist dieser Kasten erfüllt.
 >
 > 1. Fahrzeug aufbocken, beide Antriebsräder frei. Not-Aus entriegelt, Frontsensor mit freier Sicht.
 > 2. `~/fm-status --sekunden 5`: Zustand `STANDBY`, Flags `-`, beide Räder `+0 mm/s`.
